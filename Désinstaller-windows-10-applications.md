@@ -1,0 +1,1 @@
+clique droit sur le bouton démarrer séléctionner `powershell` copier coller `Get-AppXPackage | Remove-AppxPackage` dans `powershell` appuyer sur entré.

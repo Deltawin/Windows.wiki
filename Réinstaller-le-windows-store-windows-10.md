@@ -1,0 +1,1 @@
+clique droit sur le bouton démarrer séléctionner powershell copier coller `Get-AppxPackage -allusers Microsoft.WindowsStore | Foreach {Add-AppxPackage -DisableDevelopmentMode -Register "$($_.InstallLocation)\AppXManifest.xml"}` dans powershell appuyer sur entré.

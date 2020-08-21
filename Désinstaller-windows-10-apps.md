@@ -1,0 +1,1 @@
+Ouvrir une fenêtre powershell puis entré `Get-AppxPackage *Nom de l'application* | Remove-AppxPackage`

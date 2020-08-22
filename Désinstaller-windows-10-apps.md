@@ -26,10 +26,9 @@ Get-AppxPackage *WindowsSoundRecorder* | Remove-AppxPackage
 Get-AppxPackage *YourPhone* | Remove-AppxPackage
 Get-AppxPackage *ZuneMusic* | Remove-AppxPackage
 Get-AppxPackage *ZuneVideo* | Remove-AppxPackage
-
-Get-AppxPackage ** | Remove-AppxPackage
-Get-AppxPackage ** | Remove-AppxPackage
-Get-AppxPackage ** | Remove-AppxPackage
-Get-AppxPackage ** | Remove-AppxPackage
-Get-AppxPackage ** | Remove-AppxPackage
-Get-AppxPackage ** | Remove-AppxPackage
+Get-AppxPackage *Xbox.TCUI* | Remove-AppxPackage
+Get-AppxPackage *XboxApp* | Remove-AppxPackage
+Get-AppxPackage *XboxGameOverlay* | Remove-AppxPackage
+Get-AppxPackage *XboxGamingOverlay* | Remove-AppxPackage
+Get-AppxPackage *XboxIdentityProvider* | Remove-AppxPackage
+Get-AppxPackage *XboxSpeechToTextOverlay* | Remove-AppxPackage

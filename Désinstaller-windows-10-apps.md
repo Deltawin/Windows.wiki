@@ -32,3 +32,4 @@ Get-AppxPackage *XboxGameOverlay* | Remove-AppxPackage
 Get-AppxPackage *XboxGamingOverlay* | Remove-AppxPackage
 Get-AppxPackage *XboxIdentityProvider* | Remove-AppxPackage
 Get-AppxPackage *XboxSpeechToTextOverlay* | Remove-AppxPackage
+Get-AppxPackage *Windows.Photos* | Remove-AppxPackage

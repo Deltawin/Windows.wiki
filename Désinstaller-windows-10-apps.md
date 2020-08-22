@@ -1,5 +1,6 @@
 Ouvrir une fenêtre powershell puis entré `Get-AppxPackage *Nom de l'application* | Remove-AppxPackage`
 
+###DESKTOP###
 Get-AppxPackage *BingWeather* | Remove-AppxPackage
 Get-AppxPackage *GetHelp* | Remove-AppxPackage
 Get-AppxPackage *Getstarted* | Remove-AppxPackage
@@ -25,3 +26,10 @@ Get-AppxPackage *WindowsSoundRecorder* | Remove-AppxPackage
 Get-AppxPackage *YourPhone* | Remove-AppxPackage
 Get-AppxPackage *ZuneMusic* | Remove-AppxPackage
 Get-AppxPackage *ZuneVideo* | Remove-AppxPackage
+
+Get-AppxPackage ** | Remove-AppxPackage
+Get-AppxPackage ** | Remove-AppxPackage
+Get-AppxPackage ** | Remove-AppxPackage
+Get-AppxPackage ** | Remove-AppxPackage
+Get-AppxPackage ** | Remove-AppxPackage
+Get-AppxPackage ** | Remove-AppxPackage

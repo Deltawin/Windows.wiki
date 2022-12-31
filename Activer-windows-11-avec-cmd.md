@@ -1,10 +1,10 @@
 Ouvrir une cmd en tant q'administrateur
 
-étape 1 `slmgr /skms s8.uk.to`
+étape 1 `slmgr /ipk kmsclientkey`
 
-étape 2 `slmgr /ato`
+étape 2 `slmgr /skms kms8.msguides.com`
 
-étape 3 `slmgr /ipk (key)`
+étape 3 `slmgr /ato`
 
 
 `Home: TX9XD-98N7V-6WMQ6-BX7FG-H8Q99

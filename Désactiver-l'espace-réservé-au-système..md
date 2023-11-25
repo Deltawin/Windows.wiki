@@ -1,0 +1,1 @@
+Ouvrir une invite de commande puis tapez `DISM /Online /Get-ReservedStorageState` Pour vérifier l'état de l'espace réservé, puis `DISM /Online /Set-ReservedStorageState /State:Enabled` pour activer ou `DISM /Online /Set-ReservedStorageState /State:disabled` pour désactiver l'espace réservé.
